@@ -2,9 +2,13 @@
 
 ### Hệ thống trợ lý AI hỗ trợ tra cứu thông tin cho sinh viên Trường Đại học Kỹ thuật Công nghiệp Thái Nguyên (TNUT)
 
+---
+
 TNUT-AI-Assistant là hệ thống trợ lý ảo ứng dụng trí tuệ nhân tạo, được xây dựng nhằm hỗ trợ người dùng tra cứu thông tin và tìm kiếm nội dung từ nguồn dữ liệu của Trường Đại học Kỹ thuật Công nghiệp Thái Nguyên.
 
 Hệ thống ứng dụng kiến trúc Retrieval-Augmented Generation (RAG), kết hợp mô hình embedding BGE-M3 và mô hình ngôn ngữ lớn (LLM), giúp truy xuất tài liệu liên quan và tạo câu trả lời dựa trên nguồn thông tin được quản lý trong hệ thống.
+
+---
 
 ### Công nghệ sử dụng
 
@@ -32,6 +36,8 @@ Lưu ý:
 
 - Tài khoản PostgreSQL cần có quyền tạo extension vector để khởi tạo database.
 
+---
+
 ### Tải xuống mã nguồn
 
 Cách 1: Clone bằng Git
@@ -55,6 +61,8 @@ Chọn Code.
 Chọn Download ZIP.
 
 Giải nén vào thư mục mong muốn.
+
+---
 
 ### Cài đặt Backend
 
@@ -195,6 +203,8 @@ Backend sử dụng mô hình BAAI/bge-m3.
 
 Ở lần chạy đầu tiên, hệ thống có thể cần tải mô hình từ Hugging Face. Vì vậy, cần có kết nối Internet và chờ quá trình tải, khởi tạo mô hình hoàn tất.
 
+---
+
 ### Cài đặt Frontend
 
 #### 1. Mở thư mục Frontend
@@ -258,6 +268,8 @@ Chạy:
 Frontend sẽ hoạt động tại:
 
 ```http://localhost:5173```
+
+---
 
 ### Chạy toàn bộ phần mềm
 
