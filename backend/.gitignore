@@ -1,0 +1,29 @@
+# Local credentials, interpreter and generated binaries
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+*.bak
+*.dump
+
+# Uploaded files
+storage/
+
+# Runtime documents and state: NEVER delete when cleaning a deployed backend!
+storage/documents/*
+!storage/documents/.gitkeep
+storage/portal_staging/*
+!storage/portal_staging/.gitkeep
+logs/*
+!logs/portal_ops/
+!logs/web_audit_ops/
+logs/portal_ops/*
+logs/web_audit_ops/*
+!logs/portal_ops/.gitkeep
+!logs/web_audit_ops/.gitkeep
+backups/*
+!backups/.gitkeep
